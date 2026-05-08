@@ -32,7 +32,7 @@ export default function App() {
           </h2>
 
           <p className="text-xl text-black/60 uppercase tracking-[0.3em] mb-10">
-            Full Stack Developer // MERN Stack
+            Full Stack Developer // MERN Stack Developer
           </p>
 
           <div className="flex justify-center gap-4">
